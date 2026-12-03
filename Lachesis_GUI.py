@@ -433,7 +433,7 @@ def open_list_pioneers():
 
 
     # Настройка нового окна
-    new_window.title("Пионеры проекта")
+    new_window.title("Список Почета (пионеры внедрения программы)")
 
     text_widget = Text(new_window, wrap=WORD, font=("Arial", 12), bg="white", fg="black")
     text_widget.pack(padx=10, pady=10, fill=BOTH, expand=True)
@@ -1057,7 +1057,7 @@ if __name__ == '__main__':
     text_area_url.pack(side=LEFT)
 
     # Кнопка для демонстрации ФИО первопроходцев
-    button_pioneers = Button(tab_about, text="Пионеры", command=open_list_pioneers)
+    button_pioneers = Button(tab_about, text="Список Почета (пионеры внедрения программы)", command=open_list_pioneers)
     button_pioneers.pack(padx=10, pady=10)
 
 
